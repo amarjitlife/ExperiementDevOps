@@ -20,7 +20,7 @@ MENU = [
 
 @app.get("/")
 def health_check():
-    return {"status": "API is running. Visit /api/order for random order data."}
+    return {"status": "API is running and updated. Visit /api/order for random order data."}
 
 @app.get("/api/order")
 def generate_order():
